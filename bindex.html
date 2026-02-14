@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>fashion store </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        
+
+        
+            header {
+                background: linear-gradient(90deg, #334b77, #2a5298);
+                color: white;
+                padding: 15px;
+                text-align: center;
+            }
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background: #222;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #555;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Men's Fashion Store</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Welcome to Our Store</h2>
+    <p>Discover stylish watches, trendy specs, and premium men's hats at amazing prices.</p>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+<h3>Mens wear</h3>
+    <div class="product-grid">
+
+        <!-- jacket -->
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.8ZNKUziGVbiCnQ474C474&o=5&pid=21.1&w=140&h=140&rs=1&qlt=100&dpr=1.5&o=2&c=8&pcl=f5f5f5" height="60" alt="Watch">
+           
+            <h3>jaket</h3>
+            <p>$99</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+           <img src="https://www.bing.com/th?id=OPAC.x0%2bslRlGWWARJQ474C474&o=5&pid=21.1&w=140&h=140&rs=1&qlt=100&dpr=1.5&o=2&c=8&pcl=f5f5f5" height="60" alt="watch">
+           
+            <h3>t-shirt</h3>
+            <p>$199</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- pants-->
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.JBPYTJXf1%2f5s%2fw474C474&o=5&pid=21.1&w=140&h=140&rs=1&qlt=100&dpr=1.5&o=2&c=8&pcl=f5f5f5" height="60" alt="Specs">
+            <h3>pant</h3>
+            <p>$89</p>
+            <button>Add to Cart</button>
+    </div>
+
+        <!-- Men's shirts-->
+       
+        
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.QZQsxz8gmDMKzw474C474&o=5&pid=21.1&w=140&h=200&rs=1&qlt=100&dpr=1.5&o=2&c=8&pcl=f5f5f5" height="60" alt="men classic shirts">
+            <h3> classic shirt</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.lmsIgFd9Xk8muQ474C474&o=5&pid=21.1&w=128&h=128&rs=1&qlt=100&dpr=1.5&o=2&bw=6&bc=FFFFFF" height="60" alt="men shoes">
+            <h3> shoes</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.07nVUFC5rB1Ofg474C474&o=5&pid=21.1&w=128&h=128&rs=1&qlt=100&dpr=1.5&o=2&bw=6&bc=FFFFFF" height="60" alt="men shoes">
+            <h3> sneekers</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://opticone.ae/wp-content/uploads/2023/11/feather-eyeglasses-available-in-optic-one_-13.jpg" height="60" alt="men's specs">
+            <h3>men's specs </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://th.bing.com/th?id=OPAC.d%2fdsdS9MW1VQbA474C474&w=200&h=220&c=17&dpr=1.5&pid=21.1" height="60" alt="men's gogal">
+            <h3>men's belt</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://th.bing.com/th/id/OPAC.ilszgAdTuRVp1g474C474?w=220&h=210&c=17&o=5&dpr=1.5&pid=21.1" height="60" alt="men's gogal">
+            <h3>men's watch </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/61ebHG7ezaL._SX679_.jpg" height="60" alt="men's gogal">
+            <h3>men goggles</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.jockey.in/cdn/shop/files/MV16_NAVY_0103_S125_JKY_1.webp?v=1715316343&width=560" height="60" alt="men's gogal">
+            <h3>men tarack t-shirt</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.jockey.in/cdn/shop/files/9510_NV-NB_0103_S223_JKY_1.webp?v=1725619829&width=560" height="60" alt="men's gogal">
+            <h3>men tarack pants</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <p>Womens wear</p>
+        <div class="product">
+            <img src="https://th.bing.com/th/id/OPAC.y5JIZRn4RKHC8w474C474?w=160&h=220&c=17&dpr=1.5&pid=21.1" height="60" alt="men shoes">
+            <h3>women shirts</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.jockey.in/cdn/shop/files/1359_JSTRD_0105_S123_JKY_1.webp?v=1725619862&width=560" height="60" alt="women's specs">
+            <h3>women's t shirt </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.eVhvr0u6h5kJKw474C474&o=5&pid=21.1&w=140&h=106&rs=1&qlt=100&dpr=1.5&o=2&pcl=f5f5f5" height="60" alt="women's specs">
+            <h3>women's pants </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://th.bing.com/th?id=OPAC.54dh7%2fnPslXMVQ474C474&w=200&h=150&c=17&dpr=1.5&pid=21.1" height="60" alt="women's specs">
+            <h3>women's snekers </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+      
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.Ww8oLeVWf5TRNA474C474&o=5&pid=21.1&w=128&h=188&rs=1&qlt=100&dpr=1.5&o=2&bw=6&bc=FFFFFF" height="60" alt="women's specs">
+            <h3>women's specs </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://th.bing.com/th/id/OPAC.osqNjDJWntnK4g474C474?w=220&h=210&c=17&o=5&dpr=1.5&pid=21.1" height="60" alt="women's specs">
+            <h3>women's watch </h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/514ul-MJPKL._UL1500_.jpg" height="60" alt="men's gogal">
+            <h3>women's gogal</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.FsGpNun8s6rp%2bw474C474&o=5&pid=21.1&w=140&h=140&rs=1&qlt=100&dpr=1.5&o=2&c=8&pcl=f5f5f5" height="60" alt="men's gogal">
+            <h3>women's track t-shirt</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://www.bing.com/th?id=OPAC.8eCDnHGLbpMKSw474C474&o=5&pid=21.1&w=140&h=106&rs=1&qlt=100&dpr=1.5&o=2&pcl=f5f5f5" height="60" alt="men's gogal">
+            <h3>women's track t-pants</h3>
+            <p>$59</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+    
+</div>
+   
+   
+</div>
+<
+<!-- Men's pants-->
+    
+</section>
+
+<footer>
+    <p>&copy; 2026 Men's Fashion Store. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
